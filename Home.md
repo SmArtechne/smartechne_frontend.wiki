@@ -1,5 +1,12 @@
 Welcome to the Smartechne wiki!
 
+# index
+[Home](https://github.com/SmArtechne/smartechne_frontend/wiki)
+[detect](https://github.com/SmArtechne/smartechne_frontend/wiki/detect)
+[front](https://github.com/SmArtechne/smartechne_frontend/wiki/front)
+[RaspberryPi4B](https://github.com/SmArtechne/smartechne_frontend/wiki/RaspberryPi4B)
+[Reference](https://github.com/SmArtechne/smartechne_frontend/wiki/Reference)
+
 # Smartechne
 * "Smartechne" is a Flutter app developed for Gachon University's autonomous learning space, Artechné Space. 
 * This app provides real-time updates on the temperature, humidity, noise level, and available seating information within the Artechné Space. 
