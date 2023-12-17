@@ -75,8 +75,8 @@ bash ~/workspace/run_script.sh
 
 The python program works within 1 minutes delay, including booting time and preparing time.
 
-# index
+# Wiki pages
 [Home](https://github.com/SmArtechne/smartechne_frontend/wiki)  
-[detect](https://github.com/SmArtechne/smartechne_frontend/wiki/detect)  
-[front](https://github.com/SmArtechne/smartechne_frontend/wiki/front)  
+[Detect](https://github.com/SmArtechne/smartechne_frontend/wiki/Detect)  
+[FrontEnd](https://github.com/SmArtechne/smartechne_frontend/wiki/FrontEnd)  
 [Reference](https://github.com/SmArtechne/smartechne_frontend/wiki/Reference)  
