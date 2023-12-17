@@ -1,8 +1,8 @@
 Welcome to the Smartechne wiki!
 
 # Wiki pages
-[Detect](https://github.com/SmArtechne/smartechne_frontend/wiki/detect)  
-[FrontEnd](https://github.com/SmArtechne/smartechne_frontend/wiki/front)  
+[Detect](https://github.com/SmArtechne/smartechne_frontend/wiki/Detect)  
+[FrontEnd](https://github.com/SmArtechne/smartechne_frontend/wiki/FrontEnd)  
 [RaspberryPi4B](https://github.com/SmArtechne/smartechne_frontend/wiki/RaspberryPi4B)  
 [Reference](https://github.com/SmArtechne/smartechne_frontend/wiki/Reference)  
 
