@@ -36,7 +36,6 @@ we adopt the photo from the last hour. adopt the last time photo and provide the
 
 # index
 [Home](https://github.com/SmArtechne/smartechne_frontend/wiki)  
-[detect](https://github.com/SmArtechne/smartechne_frontend/wiki/detect)  
 [front](https://github.com/SmArtechne/smartechne_frontend/wiki/front)  
 [RaspberryPi4B](https://github.com/SmArtechne/smartechne_frontend/wiki/RaspberryPi4B)  
 [Reference](https://github.com/SmArtechne/smartechne_frontend/wiki/Reference)  
