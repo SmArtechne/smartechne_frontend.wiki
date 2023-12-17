@@ -11,7 +11,7 @@ Gachon Univ. Graduation Project (Prof. Min hong)
 * [Front-End:Flutter](http://github.com/SmArtechne/smartechne_frontend)
 * [Back-End:Flask](http://github.com/SmArtechne/smartechne-flask)
 * [Back-End:Spring](http://github.com/SmArtechne/smartechne-server)
-* [Raspberry-Pi](http://github.com/SmArtechne/Raspberry_Pi_4B)
+* [Raspberry-Pi](https://github.com/SmArtechne/RaspberryPi4B)
 * [ImageAugmentation](http://github.com/SmArtechne/ImageAugumentation)
 * [Detect](http://github.com/SmArtechne/detect)
 
