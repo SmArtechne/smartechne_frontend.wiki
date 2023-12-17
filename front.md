@@ -45,6 +45,5 @@ Users can stay informed about the current conditions in the space, allowing for 
 # index
 [Home](https://github.com/SmArtechne/smartechne_frontend/wiki)  
 [detect](https://github.com/SmArtechne/smartechne_frontend/wiki/detect)  
-[front](https://github.com/SmArtechne/smartechne_frontend/wiki/front)  
 [RaspberryPi4B](https://github.com/SmArtechne/smartechne_frontend/wiki/RaspberryPi4B)  
 [Reference](https://github.com/SmArtechne/smartechne_frontend/wiki/Reference)  
