@@ -17,11 +17,11 @@ we adopt the photo from the last hour. adopt the last time photo and provide the
 
 
 
-<img src = "https://github.com/SmArtechne/detect/tree/master/sampleImages/seat.png" width="300" height="300"/>
+<img src = "https://raw.githubusercontent.com/SmArtechne/detect/master/sampleImages/seat.png" width="300" height="300"/>
 
 #### Labeling images for our own matching spots for artesian places
 
-<img src = "https://github.com/SmArtechne/detect/tree/master/sampleImages/example.jpg" width="300" height="300"/>
+<img src = "https://raw.githubusercontent.com/SmArtechne/detect/master/sampleImages/example.jpg" width="300" height="300"/>
 
 #### When we ran detect.py with our custom yolomodel, we got the following result
 
@@ -29,8 +29,8 @@ we adopt the photo from the last hour. adopt the last time photo and provide the
 
 
 ---
-<img src = "https://github.com/SmArtechne/detect/tree/master/sampleImages/log.png" width="500" height="300"/>
-<img src = "https://github.com/SmArtechne/detect/tree/master/sampleImages/result.png" width="500" height="300"/>
+<img src = "https://raw.githubusercontent.com/SmArtechne/detect/master/sampleImages/log.png" width="500" height="300"/>
+<img src = "https://raw.githubusercontent.com/SmArtechne/detect/master/sampleImages/result.png" width="500" height="300"/>
 
 #### The detect process and the resulting value
 
