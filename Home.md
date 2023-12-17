@@ -24,3 +24,6 @@ Gachon Univ. Graduation Project (Prof. Min hong)
 * 서용준 : Raspberry Pi 
 * 이민기 : Yolo Learning
 * 이승민 : Flutter
+
+# Reference
+![image](https://github.com/SmArtechne/smartechne_frontend/assets/112641576/42fd7543-c1f2-4f7b-9325-c86b6edf9f40)
