@@ -74,3 +74,10 @@ bash ~/workspace/run_script.sh
 ```
 
 The python program works within 1 minutes delay, including booting time and preparing time.
+
+# index
+[Home](https://github.com/SmArtechne/smartechne_frontend/wiki)  
+[detect](https://github.com/SmArtechne/smartechne_frontend/wiki/detect)  
+[front](https://github.com/SmArtechne/smartechne_frontend/wiki/front)  
+[RaspberryPi4B](https://github.com/SmArtechne/smartechne_frontend/wiki/RaspberryPi4B)  
+[Reference](https://github.com/SmArtechne/smartechne_frontend/wiki/Reference)  
