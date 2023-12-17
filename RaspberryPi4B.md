@@ -1,6 +1,6 @@
-## 0. Default settings
+# Default settings
 
-### 0.1 Hardware specification
+## Hardware specification
 
 | Hardware            | Description                                                                                    |
 | ------------------- | ---------------------------------------------------------------------------------------------- |
@@ -9,7 +9,7 @@
 | DHT 11              | Sensor module for arduino. measure temperature and humidity                                    |
 | SD card             | Raspberry Pi's main storage. we used sandisk Ultra 64GB, which written with 'A1' Symbol        |
 
-### 0.2 Hardware default settings
+## Hardware default settings
 
 | program   | version  | Description                               |
 | --------- | -------- | ----------------------------------------- |
@@ -18,10 +18,10 @@
 | opencv    | 4.8.1    | OpenCV                                    |
 
 We used Raspberry Pi OS for out Raspberry 4B computer's OS, which basically features the picam module 3
+---
+# Code analyze
 
-## 1. Code analyze
-
-### 1.1 main.py
+## main.py
 
 [main.py](https://github.com/SmArtechne/RaspberryPi4B/blob/main/main.py)
 [modules](https://github.com/SmArtechne/RaspberryPi4B/blob/main/requirements.txt)
@@ -54,7 +54,7 @@ Used to modify an image(resize into lower resolution, rotate, and add black-back
 
 The other codes are used to capture image, add mosaic and save, read sensor data and save as json, etc., to make files and send it to s3 and delete in local for space efficiency.
 
-### 1.2 run_script.sh
+## run_script.sh
 
 [run_script.sh](https://github.com/SmArtechne/RaspberryPi4B/blob/main/run_script.sh)
 
