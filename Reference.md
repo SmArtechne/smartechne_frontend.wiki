@@ -21,8 +21,8 @@
 * The effect of noise on learning
  https://m.blog.naver.com/dcganga/221360815186https://brunch.co.kr/@kamohaeng/44
 
-# index
+# Wiki pages
 [Home](https://github.com/SmArtechne/smartechne_frontend/wiki)  
-[detect](https://github.com/SmArtechne/smartechne_frontend/wiki/detect)  
-[front](https://github.com/SmArtechne/smartechne_frontend/wiki/front)  
+[Detect](https://github.com/SmArtechne/smartechne_frontend/wiki/Detect)  
+[FrontEnd](https://github.com/SmArtechne/smartechne_frontend/wiki/FrontEnd)  
 [RaspberryPi4B](https://github.com/SmArtechne/smartechne_frontend/wiki/RaspberryPi4B)  
