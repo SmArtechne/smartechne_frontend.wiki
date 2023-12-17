@@ -26,4 +26,4 @@ Gachon Univ. Graduation Project (Prof. Min hong)
 * 이승민 : Flutter
 
 # Reference
-![Reference](http://github.com/SmArtechne/smartechne_frontend/wiki/Reference)
+[Reference](http://github.com/SmArtechne/smartechne_frontend/wiki/Reference)
