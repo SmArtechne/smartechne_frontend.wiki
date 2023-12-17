@@ -1,9 +1,3 @@
-# SmArtechne
-
-"Smartechne" is a Flutter app developed for Gachon University's autonomous learning space, Artechné Space.
-This app provides real-time updates on the temperature, humidity, noise level, and available seating information within the Artechné Space.
-Users can stay informed about the current conditions in the space, allowing for more efficient utilization of the area.
-
 ## Installation
 
 1. **Install Flutter SDK**: Install the Flutter SDK to run the project. Download and install the SDK for your operating system from the [Flutter official website](https://flutter.dev/docs/get-started/install).
@@ -30,6 +24,9 @@ Users can stay informed about the current conditions in the space, allowing for 
 5. **Connect an emulator or device**: Connect the app to an emulator or a physical device for testing.
 
 ## Usage
+
+It is still a demo version (Only the 4th, 5th, and 7th floors of the AI building are made
+), so it is not available for actual service, but once the actual camera is installed, you can check the information of Artechne Space in real time.
 
 1. **Run the App**: Follow the installation steps mentioned above.
 2. **Select a Building for Real-time Information**: Begin by selecting a building you want to view real-time information for.
