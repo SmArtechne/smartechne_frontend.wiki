@@ -20,3 +20,9 @@
  https://www.sciencedirect.com/science/article/pii/S2214157X21006213 
 * The effect of noise on learning
  https://m.blog.naver.com/dcganga/221360815186https://brunch.co.kr/@kamohaeng/44
+
+# index
+[Home](https://github.com/SmArtechne/smartechne_frontend/wiki)  
+[detect](https://github.com/SmArtechne/smartechne_frontend/wiki/detect)  
+[front](https://github.com/SmArtechne/smartechne_frontend/wiki/front)  
+[RaspberryPi4B](https://github.com/SmArtechne/smartechne_frontend/wiki/RaspberryPi4B)  
